@@ -1,3 +1,5 @@
+<img src="assets/header.svg" alt="Mukul Joshi — CYB3RFY" width="100%">
+
 # Mukul Joshi
 
 **AI engineer.** Agent systems, security tooling, and the occasional flute.
