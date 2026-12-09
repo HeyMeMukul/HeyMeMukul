@@ -25,11 +25,11 @@ Most of what I build is an agent doing something that used to need me.
 
 ## What I work with
 
-**Languages** — Python, TypeScript, C/C++, Bash, SQL
-**Agents** — OpenCode, multi-agent orchestration, tool calling, evals, RAG
-**Models** — Claude, Gemini, GPT, DeepSeek, and whatever survives the benchmark
-**Security** — Burp Suite, Nmap, Wireshark, Ghidra, radare2, CDP
-**Building** — Next.js, React, three.js, FastAPI, Docker
+- **Languages** — Python, TypeScript, C/C++, Bash, SQL
+- **Agents** — OpenCode, multi-agent orchestration, tool calling, evals, RAG
+- **Models** — Claude, Gemini, GPT, DeepSeek, and whatever survives the benchmark
+- **Security** — Burp Suite, Nmap, Wireshark, Ghidra, radare2, CDP
+- **Building** — Next.js, React, three.js, FastAPI, Docker
 
 ---
 
