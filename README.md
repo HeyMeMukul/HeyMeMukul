@@ -1,59 +1,52 @@
 <img src="assets/header.svg" alt="Mukul Joshi — CYB3RFY" width="100%">
 
+I build agent systems — the queue, the sandbox, the gate that refuses to pass a bad answer.
+Most of what I know about that came from pointing an agent at security work and watching it
+fail in interesting ways.
 
-**AI engineer.** Agent systems, security tooling, and the occasional flute.
+I'm an AI engineer intern at **Auxo AI**, studying computer engineering in Pune. I spent a few
+years placing in CTFs, and I write up the reverse engineering and binary exploitation I'm
+learning on [YouTube](https://www.youtube.com/@CYB3RFY).
 
-*I build agent systems for a living, break web apps for fun, and play the flute when I've had enough of both.*
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/HeyMeMukul/bughunter"><img src="assets/plate-1.svg" alt="bughunter — a two-role security agent with Python gates" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/HeyMeMukul/AI-CTF-MACHINE"><img src="assets/plate-2.svg" alt="AI-CTF-MACHINE — a CTF agent built around a queue, a sandbox and an oracle" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/HeyMeMukul/sargam-cafe"><img src="assets/plate-3.svg" alt="Sargam Cafe — raga transcription with the meend intact" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/HeyMeMukul/AI-Video-Pipeline"><img src="assets/plate-4.svg" alt="AI-Video-Pipeline — agent stages that produce a finished short film" width="100%"></a></td>
+  </tr>
+</table>
 
-I'm an AI engineer at Auxo AI. I got here through offence — security research at Fenrir, IoT security at CopperCloud, five CTF podiums, a C|PENT — and that background is why I don't trust an agent that can't prove what it did.
+### What each one is
 
-Most of what I build is an agent doing something that used to need me: hunting bugs, solving CTFs, turning a song into a piano arrangement.
+**bughunter** — a coding agent run as a two-role security team. A Lead plans, a Worker executes
+one bounded task, and the parts that matter are enforced in Python rather than in the prompt:
+scope profiles, evidence floors, proof strength, and a report firewall that returns a receipt.
+618 tests, and a fixture that fails the build if a finding stops being provable.
 
-```
-NOW       AI Engineer Intern, Auxo AI
-BEFORE    Security research (Fenrir) · IoT security (CopperCloud)
-BASED     Pune, India
-ALSO      @CYB3RFY on YouTube — 130 videos, mostly one bug at a time
-```
+**AI-CTF-MACHINE** — the same problem seen from the other end. A CTF agent is mostly an
+operations problem: a queue, a sandbox, a submit ledger and an oracle. The interesting code is
+the lease and the verdict, not the prompt.
 
----
+**sargam-cafe** — I play bansuri. Every transcription tool I tried handled Western pop and
+mangled Indian film music: it heard the harmonium, flattened a glide into one note, and returned
+MIDI that sounded like typing. This one measures the pitch curve instead of snapping it to a
+scale, then keeps the meend and the kan.
 
-## What I'm building
+**AI-Video-Pipeline** — agent stages for a short film: references in, keyframes and clips out,
+with the artefacts on disk at every step so a failed shot can be re-run without redoing the film.
 
-**[BugHunter](https://github.com/HeyMeMukul/bughunter)** — agents that hunt bugs. A Lead/Worker framework that runs a programme end to end: reconnaissance, endpoint mapping, structured testing, validation, reporting. Scope is enforced in the pipeline, not in a policy document.
+### Records
 
-**[AI-CTF-MACHINE](https://github.com/HeyMeMukul/AI-CTF-MACHINE)** — two ways to solve a CTF with an agent. An interactive copilot that keeps a human in the loop, or a fully autonomous engine that polls CTFd, spins a Docker sandbox per challenge, and only submits a flag after an oracle check passes.
+1st — CTFQuest '26 · 2nd — H7CTF (top 0.2%) · 2nd — DY Patil Offline CTF · 3rd — Code Intrusion,
+IIIT Bhagalpur · 3rd — SCIT CyberON · TryHackMe top 1%
 
-**[Sargam Cafe](https://github.com/HeyMeMukul/sargam-cafe)** — ear training and transcription for Indian classical music. Detects the key, pulls the vocal melody out of a recording, and renders it back as expressive piano with meend, kan and gamak still attached.
+### Elsewhere
 
-**[CineStorm](https://github.com/HeyMeMukul/AI-Video-Pipeline)** — an eleven-agent virtual film studio. One line of story in, a scripted, voiced, scored vertical reel out.
+[cyb3rfy.me](https://cyb3rfy.me) · [YouTube](https://www.youtube.com/@CYB3RFY) ·
+[LinkedIn](https://www.linkedin.com/in/memukuljoshi/) · [Instagram](https://www.instagram.com/heymemukul) ·
+[Telegram](https://t.me/+OlN5_oflHy4xNWU1)
 
----
-
-## How I think about it
-
-- **An agent that can't prove its output isn't an agent.** It's a chatbot with tools. BugHunter gates on scope; AI-CTF-MACHINE gates on an oracle. The gate is the product.
-- **Most agent demos work because the task is easy.** The interesting engineering is the eval, not the demo.
-- **Tools that only work for one tradition aren't finished.** Every transcriber I tried turned a raga into nonsense, so I built one that doesn't.
-
----
-
-## Working with
-
-| | |
-|---|---|
-| **Agents** | Multi-agent orchestration in OpenCode, tool calling, planner/worker loops, memory, RAG |
-| **Models** | Claude, Gemini, GPT, DeepSeek — and whatever survives the benchmark |
-| **Languages** | Python, TypeScript, C/C++, Bash, SQL |
-| **Security** | Web exploitation, forensics, reverse engineering, Burp, Nmap, Ghidra, CDP |
-| **Building** | Next.js, React, three.js, FastAPI, Docker |
-
----
-
-## Elsewhere
-
-[**cyb3rfy.me**](https://cyb3rfy.me) — the long version, and the machine it runs on
-[**YouTube**](https://www.youtube.com/@CYB3RFY) — 130 videos on web exploitation and CTF methodology
-[**LinkedIn**](https://www.linkedin.com/in/memukuljoshi/) · [**Instagram**](https://www.instagram.com/heymemukul) · [**Email**](mailto:memukuljoshi@gmail.com)
-
-<sub>If you're hiring for agent engineering or security tooling, the site has the dossier. Everything above is true as of this commit.</sub>
+<sub>Off the clock: bansuri, guitar, ukulele, harmonium, and far too much MIDI.</sub>
