@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="232" viewBox="0 0 640 232" role="img" aria-label="AI-Video-Pipeline">
-  <rect x="0.5" y="0.5" width="639" height="231" fill="#0e0e0e" stroke="#2a2a26"/>
-  <text x="34" y="52" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="4.6" fill="#6e6a5f">CUT 04 / 2026</text>
-  <text x="32" y="108" font-family="Georgia,'Times New Roman',serif" font-size="33" fill="#e8e3d3" letter-spacing="-0.4">AI-Video-Pipeline</text>
-  <line x1="34" y1="127" x2="146" y2="127" stroke="#ffb000" stroke-opacity="0.8"/>
-  <line x1="146" y1="127" x2="606" y2="127" stroke="#2a2a26"/>
-  <text x="34" y="156" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#a8a195">Agent stages that turn a folder of</text>
-  <text x="34" y="176" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#a8a195">references into a finished short film.</text>
-  <text x="34" y="210" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" letter-spacing="3.2" fill="#6e6a5f">PYTHON &#183; MULTI-AGENT &#183; MIT</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="252" viewBox="0 0 640 252" role="img" aria-label="AI-Video-Pipeline">
+  <rect x="0.5" y="0.5" width="639" height="251" fill="#0e0e0e" stroke="#2a2a26"/>
+  <text x="34" y="54" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="4.6" fill="#6e6a5f">CUT 04 / 2026</text>
+  <text x="32" y="114" font-family="Georgia,'Times New Roman',serif" font-size="37" fill="#e8e3d3" letter-spacing="-0.4">AI-Video-Pipeline</text>
+  <line x1="34" y1="134" x2="152" y2="134" stroke="#ffb000" stroke-opacity="0.8"/>
+  <line x1="152" y1="134" x2="606" y2="134" stroke="#2a2a26"/>
+  <text x="34" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" fill="#a8a195">Agent stages that turn a folder of</text>
+  <text x="34" y="188" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" fill="#a8a195">references into a finished short film.</text>
+  <text x="34" y="228" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="3.2" fill="#6e6a5f">PYTHON &#183; MULTI-AGENT &#183; MIT</text>
 </svg>
