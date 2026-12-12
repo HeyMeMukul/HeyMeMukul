@@ -36,15 +36,6 @@ That failure log is what I build from.
 > **The through-line.** Every project below ships the gate, the ledger, or the oracle that the
 > demo needed once the prompt stopped being enough.
 
-## 🔭 Now
-
-| | |
-|---|---|
-| **Day job** | AI engineer intern at **Auxo AI** |
-| **Studying** | Computer engineering, Pune |
-| **Shipping** | [clipforge](https://github.com/HeyMeMukul/clipforge) — an MIT-licensed AI clipping pipeline for gaming Shorts |
-| **Writing** | Notes on agent failure modes at [cyb3rfy.me](https://cyb3rfy.me) |
-
 ## 🧪 Selected work
 
 <table>
